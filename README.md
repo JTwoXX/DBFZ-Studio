@@ -47,13 +47,11 @@ If you have the optional local catalogs, open **Settings → Connect catalogs**.
 | :---: | :---: |
 | ![Editing the color of Goku’s outfit with a live character preview][colors] | ![Browsing fighter themes and previewing Goku’s original track][music] |
 
-## Updates and Windows signing
+## Automatic updates
 
 The installer is the only file you need from [Releases](https://github.com/JTwoXX/DBFZ-Studio/releases). Studio checks for updates on startup, downloads them in the background and installs them when you close it. To update sooner, choose **Restart to update**. You can also check manually in **Settings → Check for updates**.
 
 **Upgrading from v1.0.0?** Run the installer once to enable automatic updates. Your library and presets stay in place.
-
-The installer is self-signed by **JTwoXX**. Windows may show an unknown publisher or SmartScreen warning. You can compare the installer’s SHA-256 with the [published checksum](https://github.com/JTwoXX/DBFZ-Studio/releases/latest). You don’t need to install a certificate or change Windows security settings.
 
 [banner]: https://raw.githubusercontent.com/JTwoXX/DBFZ-Studio/47e1c5e812062c6ff8cc3e74aeefb2cd716036e0/banner.png
 [jtwoxx]: https://raw.githubusercontent.com/JTwoXX/DBFZ-Studio/47e1c5e812062c6ff8cc3e74aeefb2cd716036e0/jtwoxx.png
