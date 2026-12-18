@@ -14,7 +14,7 @@
 2. Open **Browse mods → JTwoXX**. Choose a mod and select **Install**.
 3. Open **Gameplay**, enable the mod and select **Launch game** for offline play.
 
-| JTwoXX mods | GameBanana |
+| JTwoXX mods | Browse mods |
 | :---: | :---: |
 | ![Better Training Tools and DBFZ Tag Cancel in the JTwoXX catalog][jtwoxx] | ![Community stages and skins in Studio’s GameBanana browser][community] |
 
