@@ -12,6 +12,14 @@ A Windows mod manager for the Steam edition of **Dragon Ball FighterZ**. Manage 
 
 Studio checks for updates when you open it. New versions download in the background and install when Studio closes. You can also choose **Restart to update** or use **Settings → Check for updates**.
 
+## JTwoXX mods
+
+In Studio v1.0.2 or later, open **Browse mods → JTwoXX** to install [Better Training Tools and DBFZ Tag Cancel](https://github.com/JTwoXX/DBFZ-MODS-Releases/releases/latest). Enable them in **Gameplay** for offline play. Studio verifies the catalog signature and each ZIP’s SHA-256 before installing.
+
+## Windows signing
+
+Starting with v1.0.2, the installer is self-signed as **JTwoXX**. Windows may still show an unknown publisher or a SmartScreen warning. Use the official download above and compare the checksum on the release page. Studio requires no changes to Windows trust settings.
+
 [Release notes and checksums](https://github.com/JTwoXX/DBFZ-Studio/releases/latest) · [All releases](https://github.com/JTwoXX/DBFZ-Studio/releases)
 
 The installer is the only file you need. Studio uses the other release files for automatic updates.
